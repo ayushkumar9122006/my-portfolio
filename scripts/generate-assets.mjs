@@ -1,7 +1,6 @@
-// Regenerates public/og.png, public/apple-touch-icon.png and public/resume.pdf.
+// Regenerates public/og.png and public/apple-touch-icon.png.
 // Needs Playwright with Chromium: `npm i -D playwright && npx playwright install chromium`
 // (not a project dependency, so normal installs and Vercel builds stay small).
-// Pass --skip-resume once you have replaced resume.pdf with your own file.
 import { createRequire } from 'node:module';
 import { readFileSync } from 'node:fs';
 
@@ -18,20 +17,6 @@ svg{position:absolute;right:50px;top:150px;opacity:.75}</style>
 
 const icon = `<body style="margin:0">${readFileSync('public/favicon.svg', 'utf8').replace('<svg ', '<svg width="180" height="180" ').replace('rx="14"', 'rx="0"')}</body>`;
 
-const resume = `<style>@page{size:A4;margin:14mm 16mm}body{font:10pt/1.45 Helvetica,Arial,sans-serif;color:#111;margin:0}h1{font-size:22pt;margin:0}h2{font-size:10pt;letter-spacing:.12em;text-transform:uppercase;border-bottom:1px solid #999;padding-bottom:2px;margin:14px 0 6px}
-p{margin:2px 0}ul{margin:2px 0 6px;padding-left:16px}.row{display:flex;justify-content:space-between;gap:12px}a{color:#2b2bb5;text-decoration:none}</style>
-<h1>Ayush Kumar</h1><p>AI Engineer | Software Developer | Full-Stack Developer</p>
-<p><a href="https://github.com/ayushkumar9122006">github.com/ayushkumar9122006</a> · <a href="https://www.linkedin.com/in/ayush-kumar-bb342327b">linkedin.com/in/ayush-kumar-bb342327b</a></p>
-<h2>Education</h2><div class="row"><b>Indian Institute of Technology Patna — B.Tech, Mechanical Engineering</b><span>2024 – 2028</span></div><p>CPI: 8.19</p><p><b>Nalanda Collegiate +2 School, Biharsharif</b> — Class 12, BSEB: 79%</p><p><b>St. Joseph Academy, Biharsharif</b> — Class 10, CBSE: 89%</p>
-<h2>Leadership</h2><div class="row"><b>Head, Database Committee — AIR Cell, IIT Patna</b><span>2026 – 2027</span></div><ul><li>Led approximately 50 student volunteers.</li></ul><div class="row"><b>Associate, Database Committee — AIR Cell, IIT Patna</b><span>2025 – 2026</span></div>
-<h2>Projects</h2>
-<p><b>QuiZee</b> — JEE exam and analytics platform (React, FastAPI, PostgreSQL) · <a href="https://quizee-family.vercel.app">quizee-family.vercel.app</a></p><ul><li>Server-scored CBT exam screen, rank and percentile analytics, PDF question import.</li><li>Cut progress-page load from about 18 s to 0.5 s by optimising database access (benchmark: 2,000 students × 10 tests).</li></ul>
-<p><b>Unsupervised Deepfake Video Detection</b> — PyTorch, scikit-learn</p><ul><li>KMeans/GMM pseudo-labels on about 126,000 face images; M2TR transformer with contrastive learning.</li></ul>
-<p><b>Context Compression for AI Agents</b> — Python</p><ul><li>Graph-based conversation memory that compiles only active facts into the prompt.</li></ul>
-<p><b>PDF-GPT</b> — Sentence Transformers, FAISS, Ollama</p><ul><li>Local question answering over PDF documents.</li></ul>
-<p><b>OmniMind AI</b> (in development) — multimodal RAG with verified citations.</p>
-<h2>Skills</h2><p><b>Languages:</b> Python, C, C++, JavaScript, SQL</p><p><b>Web:</b> React, Tailwind CSS, Vite, FastAPI, REST APIs, WebSockets</p><p><b>AI/ML:</b> PyTorch, scikit-learn, NumPy, Pandas, Sentence Transformers, FAISS, Ollama, RAG, NLP</p><p><b>Data and tools:</b> PostgreSQL, Neon, Supabase, Redis, Kafka, Docker, Git, Vercel, Render</p>`;
-
 const browser = await chromium.launch();
 const page = await browser.newPage({ viewport: { width: 1200, height: 630 } });
 await page.setContent(og);
@@ -40,9 +25,5 @@ await page.screenshot({ path: 'public/og.png' });
 await page.setViewportSize({ width: 180, height: 180 });
 await page.setContent(icon);
 await page.screenshot({ path: 'public/apple-touch-icon.png' });
-if (!process.argv.includes('--skip-resume')) {
-  await page.setContent(resume);
-  await page.pdf({ path: 'public/resume.pdf', format: 'A4', printBackground: true, preferCSSPageSize: true });
-}
 await browser.close();
 console.log('assets written');

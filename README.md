@@ -47,8 +47,6 @@ All text lives in `src/data/`; components do not need to change.
 
 ## To fill in
 
-- [ ] **Email:** `email` in `src/data/site.ts` is empty. Adding it enables the email button and copy action.
-- [ ] **Résumé:** `public/resume.pdf` is a one-page summary generated from the facts on this site. Replace it with your own (same name).
 - [ ] **QuiZee and OmniMind repositories:** they are private, so the site says so instead of linking to a 404. After making one public, set `repo.isPublic: true` in `projects.ts`.
 - [ ] **Availability line:** the hero says "Open to opportunities" (`src/components/Hero.tsx`). Change it if that is not right.
 
@@ -71,12 +69,12 @@ Claims were checked against the repositories (December 2026).
 - GitHub data comes from public, token-free endpoints (`api.github.com` and `github-contributions-api.jogruber.de`), is fetched only near that section and cached for an hour. If it fails, the curated repository list and profile link remain.
 - Case studies are linkable (`/#project/quizee`).
 
-## Regenerating images and the résumé
+## Regenerating images
 
-`scripts/generate-assets.mjs` writes the social preview, touch icon and résumé PDF. It needs Playwright:
+`scripts/generate-assets.mjs` writes the social preview and touch icon. It needs Playwright:
 
 ```bash
-npm i --no-save playwright && npx playwright install chromium && node scripts/generate-assets.mjs --skip-resume
+npm i --no-save playwright && npx playwright install chromium && node scripts/generate-assets.mjs
 ```
 
-Drop `--skip-resume` to regenerate the PDF too (this overwrites `public/resume.pdf`).
+To update the résumé, replace `public/resume.pdf`.

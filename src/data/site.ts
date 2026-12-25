@@ -3,8 +3,8 @@ export const site = {
   role: 'AI Engineer | Software Developer | IIT Patna',
   description:
     'I build intelligent systems, scalable applications, and technology-driven products that solve real-world problems.',
-  /** Add your address here to switch on the email button and copy-to-clipboard. */
-  email: '',
+  /** Clearing this hides the email button and copy action. */
+  email: 'ayushkumar9122006@gmail.com',
   /** Replace public/resume.pdf with your own résumé (same file name). */
   resume: { href: '/resume.pdf', fileName: 'Ayush-Kumar-Resume.pdf' },
   github: { user: 'ayushkumar9122006', url: 'https://github.com/ayushkumar9122006' },
