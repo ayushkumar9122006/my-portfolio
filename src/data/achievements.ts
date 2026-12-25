@@ -34,7 +34,7 @@ export const credentials: Credential[] = [
   { title: 'Amazon ML Summer School', issuer: 'Amazon', date: 'Aug 2026', href: 'https://drive.google.com/file/d/1wzh_gFNpsQLsGBvmI86U4ffsOqcyFpuX/view', linkLabel: 'Certificate' },
   { title: 'Summer Analytics', issuer: 'IIT Guwahati', date: 'Aug 2026', href: 'https://drive.google.com/file/d/1h6PaAm7KAdRIsPErE-thdjvzVlNxHNTv/view', linkLabel: 'Certificate' },
   { title: 'Accenture Innovation Challenge', issuer: 'Advanced to the development round', date: 'Aug 2026' },
-  { title: 'Dynamic Programming Camp', issuer: 'AlgoUniversity', date: 'Jun 2026', href: 'https://d3uam8jk4sa4y4.cloudfront.net/static/certificates/Dynamic_Programming_camp/ayush-kumar.png', linkLabel: 'Certificate' },
+  { title: 'Dynamic Programming Camp', issuer: 'AlgoUniversity', date: 'Jun 2026' },
   { title: 'Google Student Upskilling Launchpad', issuer: 'Google', date: 'Jul 2025', href: 'https://drive.google.com/file/d/1rYgwkn1JJy3h4MvzKxjFSGbuFb9pA0gL/view', linkLabel: 'Certificate' },
   { title: 'Codeforces Specialist', issuer: 'Max rating 1402', href: 'https://codeforces.com/profile/ayushkumar9122006', linkLabel: 'Profile' },
   { title: 'LeetCode', issuer: '300+ problems solved', href: 'https://leetcode.com/u/zerobug_coders/', linkLabel: 'Profile' },
