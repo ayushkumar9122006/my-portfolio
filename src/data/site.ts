@@ -1,6 +1,6 @@
 export const site = {
   name: 'Ayush Kumar',
-  role: 'AI Engineer | Software Developer | IIT Patna',
+  role: 'Aspiring AI Engineer | Software Developer | IIT Patna',
   description:
     'I build intelligent systems, scalable applications, and technology-driven products that solve real-world problems.',
   /** Clearing this hides the email button and copy action. */
