@@ -9,7 +9,14 @@ export function useScrollReveals() {
       ScrollTrigger.batch('[data-reveal]', {
         start: 'top 90%',
         once: true,
-        onEnter: (els) => gsap.to(els, { opacity: 1, y: 0, duration: 0.9, ease: 'power3.out', stagger: 0.08, overwrite: true }),
+        onEnter: (els) => {
+          // After a jump the batch also holds everything skipped over. Show those at once,
+          // so the items on screen never wait behind them in the stagger.
+          const passed = els.filter((el) => el.getBoundingClientRect().bottom < 0);
+          const visible = els.filter((el) => !passed.includes(el));
+          if (passed.length) gsap.set(passed, { opacity: 1, y: 0, overwrite: true });
+          if (visible.length) gsap.to(visible, { opacity: 1, y: 0, duration: 0.9, ease: 'power3.out', stagger: { amount: Math.min(0.5, visible.length * 0.08) }, overwrite: true });
+        },
       });
       gsap.utils.toArray<HTMLElement>('[data-words]').forEach((el) => {
         gsap.from(el.querySelectorAll('[data-word]'), {
