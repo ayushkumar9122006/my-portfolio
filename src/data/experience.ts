@@ -1,15 +1,22 @@
 import type { TimelineEntry } from '../types';
 
-/** Newest first. Add `role` and `details` lines when you can stand behind them. */
+/** Newest first. */
 export const timeline: TimelineEntry[] = [
-  { id: 'shiksha', organisation: 'Shiksha Coaching Classes', period: 'May 2026 – July 2026', kind: 'Experience', details: [] },
-  { id: 'inditronix', organisation: 'Inditronix AI Labs', period: 'August 2025 – October 2025', kind: 'Experience', details: [] },
   {
-    id: 'aircell',
-    organisation: 'AIR Cell — IIT Patna',
-    role: 'Head of Database Community',
+    id: 'air-head',
+    organisation: 'AIR Cell, IIT Patna',
+    role: 'Head, Database Committee',
+    period: '2026 – 2027',
     kind: 'Leadership',
-    details: ['Led approximately 50 student volunteers.'],
+    details: ['Alumni & International (AIR) Cell.', 'Led approximately 50 student volunteers.'],
+  },
+  {
+    id: 'air-associate',
+    organisation: 'AIR Cell, IIT Patna',
+    role: 'Associate, Database Committee',
+    period: '2025 – 2026',
+    kind: 'Leadership',
+    details: ['Alumni & International (AIR) Cell.'],
   },
   {
     id: 'iitp',
@@ -17,6 +24,20 @@ export const timeline: TimelineEntry[] = [
     role: 'B.Tech, Mechanical Engineering',
     period: '2024 – 2028',
     kind: 'Education',
-    details: ['Current CPI: 8.19'],
+    details: ['Admitted through JEE.', 'Current CPI: 8.19'],
+  },
+  {
+    id: 'class-12',
+    organisation: 'Nalanda Collegiate +2 School',
+    role: 'Class 12, BSEB',
+    kind: 'Education',
+    details: ['Scored 79%.', 'Biharsharif, Bihar'],
+  },
+  {
+    id: 'class-10',
+    organisation: 'St. Joseph Academy',
+    role: 'Class 10, CBSE',
+    kind: 'Education',
+    details: ['Scored 89%.', 'Biharsharif, Bihar'],
   },
 ];

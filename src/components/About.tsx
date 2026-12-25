@@ -5,7 +5,7 @@ const facts = [
   { k: 'Discipline', v: 'Mechanical Engineering' },
   { k: 'Focus', v: 'AI/ML, RAG, agents, backend and full-stack systems' },
   { k: 'Mindset', v: 'Measure the problem, then engineer the fix' },
-  { k: 'Leadership', v: 'Head of Database Community, AIR Cell' },
+  { k: 'Leadership', v: 'Head of Database Committee, AIR Cell' },
 ];
 
 export function About() {

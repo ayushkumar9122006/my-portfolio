@@ -22,9 +22,8 @@ const resume = `<style>@page{size:A4;margin:14mm 16mm}body{font:10pt/1.45 Helvet
 p{margin:2px 0}ul{margin:2px 0 6px;padding-left:16px}.row{display:flex;justify-content:space-between;gap:12px}a{color:#2b2bb5;text-decoration:none}</style>
 <h1>Ayush Kumar</h1><p>AI Engineer | Software Developer | Full-Stack Developer</p>
 <p><a href="https://github.com/ayushkumar9122006">github.com/ayushkumar9122006</a> · <a href="https://www.linkedin.com/in/ayush-kumar-bb342327b">linkedin.com/in/ayush-kumar-bb342327b</a></p>
-<h2>Education</h2><div class="row"><b>Indian Institute of Technology Patna — B.Tech, Mechanical Engineering</b><span>2024 – 2028</span></div><p>CPI: 8.19</p>
-<h2>Experience</h2><div class="row"><b>Shiksha Coaching Classes</b><span>May 2026 – July 2026</span></div><div class="row"><b>Inditronix AI Labs</b><span>August 2025 – October 2025</span></div>
-<h2>Leadership</h2><p><b>Head of Database Community, AIR Cell, IIT Patna</b></p><ul><li>Led approximately 50 student volunteers.</li></ul>
+<h2>Education</h2><div class="row"><b>Indian Institute of Technology Patna — B.Tech, Mechanical Engineering</b><span>2024 – 2028</span></div><p>CPI: 8.19</p><p><b>Nalanda Collegiate +2 School, Biharsharif</b> — Class 12, BSEB: 79%</p><p><b>St. Joseph Academy, Biharsharif</b> — Class 10, CBSE: 89%</p>
+<h2>Leadership</h2><div class="row"><b>Head, Database Committee — AIR Cell, IIT Patna</b><span>2026 – 2027</span></div><ul><li>Led approximately 50 student volunteers.</li></ul><div class="row"><b>Associate, Database Committee — AIR Cell, IIT Patna</b><span>2025 – 2026</span></div>
 <h2>Projects</h2>
 <p><b>QuiZee</b> — JEE exam and analytics platform (React, FastAPI, PostgreSQL) · <a href="https://quizee-family.vercel.app">quizee-family.vercel.app</a></p><ul><li>Server-scored CBT exam screen, rank and percentile analytics, PDF question import.</li><li>Cut progress-page load from about 18 s to 0.5 s by optimising database access (benchmark: 2,000 students × 10 tests).</li></ul>
 <p><b>Unsupervised Deepfake Video Detection</b> — PyTorch, scikit-learn</p><ul><li>KMeans/GMM pseudo-labels on about 126,000 face images; M2TR transformer with contrastive learning.</li></ul>

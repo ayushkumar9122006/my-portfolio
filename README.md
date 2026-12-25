@@ -49,7 +49,6 @@ All text lives in `src/data/`; components do not need to change.
 
 - [ ] **Email:** `email` in `src/data/site.ts` is empty. Adding it enables the email button and copy action.
 - [ ] **Résumé:** `public/resume.pdf` is a one-page summary generated from the facts on this site. Replace it with your own (same name).
-- [ ] **Experience:** role titles and `details` for Inditronix AI Labs and Shiksha Coaching Classes.
 - [ ] **QuiZee and OmniMind repositories:** they are private, so the site says so instead of linking to a 404. After making one public, set `repo.isPublic: true` in `projects.ts`.
 - [ ] **Availability line:** the hero says "Open to opportunities" (`src/components/Hero.tsx`). Change it if that is not right.
 
