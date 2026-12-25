@@ -2,10 +2,12 @@ import { useCallback, useEffect, useState } from 'react';
 import { Maximize2 } from 'lucide-react';
 import { projects } from '../data/projects';
 import type { Project } from '../types';
+import { LatencyRace } from './LatencyRace';
 import { ProjectDetail } from './ProjectDetail';
 import { ProjectLinks } from './ProjectLinks';
 import { ProjectVisual } from './ProjectVisual';
 import { SectionHeading } from './SectionHeading';
+import { Tilt } from './Tilt';
 
 const PREFIX = '#project/';
 const fromHash = () => projects.find((p) => location.hash === PREFIX + p.id) ?? null;
@@ -16,7 +18,9 @@ function ProjectShowcase({ project, flip, featured, onOpen }: { project: Project
       <div className={`shell grid items-center gap-10 ${featured ? '' : 'lg:grid-cols-12 lg:gap-16'}`}>
         <div data-reveal className={featured ? '' : `lg:col-span-7 ${flip ? 'lg:order-2' : ''}`}>
           <button type="button" className="visual-button" onClick={onOpen} aria-label={`Open ${project.name} case study`}>
-            <ProjectVisual kind={project.visual} />
+            <Tilt>
+              <ProjectVisual kind={project.visual} />
+            </Tilt>
           </button>
         </div>
         <div className={featured ? 'grid gap-8 lg:grid-cols-2 lg:gap-16' : `lg:col-span-5 ${flip ? 'lg:order-1' : ''}`}>
@@ -35,6 +39,7 @@ function ProjectShowcase({ project, flip, featured, onOpen }: { project: Project
                 <span>{project.highlight.text}</span>
               </p>
             )}
+            {project.id === 'quizee' && <LatencyRace />}
           </div>
           <div className={featured ? '' : 'mt-6'}>
             <dl data-reveal className="space-y-4 text-[0.95rem] text-muted">

@@ -1,6 +1,17 @@
 import { gsap, ScrollTrigger, useGSAP, MOTION_OK } from './gsap';
 
-/** One place for scroll behaviour: [data-reveal], [data-words] and [data-parallax]. */
+/** Decorative cues, set up after load so they never compete with first paint and input. */
+function addScrollCues() {
+  gsap.utils.toArray<HTMLElement>('[data-read]').forEach((el) => {
+    gsap.fromTo(el.children, { color: '#6f6d80' }, { color: '#f1eff8', ease: 'none', stagger: 0.1, scrollTrigger: { trigger: el, start: 'top 82%', end: 'top 38%', scrub: 0.4 } });
+  });
+  gsap.fromTo('.scroll-progress', { scaleX: 0 }, { scaleX: 1, ease: 'none', scrollTrigger: { start: 0, end: 'max', scrub: 0.2 } });
+  gsap.utils.toArray<HTMLElement>('.timeline-item').forEach((el) => {
+    ScrollTrigger.create({ trigger: el, start: 'top 65%', onToggle: (self) => el.classList.toggle('lit', self.isActive || self.progress === 1), end: 'max' });
+  });
+}
+
+/** One place for scroll behaviour: [data-reveal], [data-words] and [data-parallax], plus reading, progress and timeline cues. */
 export function useScrollReveals() {
   useGSAP(() => {
     const mm = gsap.matchMedia();
@@ -27,6 +38,10 @@ export function useScrollReveals() {
           scrollTrigger: { trigger: el, start: 'top 88%', once: true },
         });
       });
+    });
+    mm.add(MOTION_OK, (context) => {
+      const id = setTimeout(() => context.add(addScrollCues), 1200);
+      return () => clearTimeout(id);
     });
     mm.add(`${MOTION_OK} and (min-width: 900px)`, () => {
       gsap.utils.toArray<HTMLElement>('[data-parallax]').forEach((el) => {

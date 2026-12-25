@@ -28,6 +28,7 @@ export function Hero({ ready }: { ready: boolean }) {
         gsap.fromTo('.hero-char', { yPercent: 115 }, { yPercent: 0, duration: 0.9, ease: 'power4.out', stagger: 0.018 });
         gsap.fromTo('.hero-actions', { y: 20 }, { y: 0, duration: 0.8, delay: 0.6, ease: 'power3.out' });
         gsap.fromTo('.hero-fade:not(.hero-actions)', { opacity: 0, y: 20 }, { opacity: 1, y: 0, duration: 0.8, delay: 0.35, stagger: 0.09, ease: 'power3.out' });
+        if (matchMedia('(min-width: 900px)').matches) gsap.to('.hero-visual', { yPercent: 22, ease: 'none', scrollTrigger: { trigger: root.current, start: 'top top', end: 'bottom top', scrub: true } });
         gsap.to('.hero-copy', { yPercent: -8, ease: 'none', scrollTrigger: { trigger: root.current, start: 'center center', end: 'bottom top', scrub: true } });
       });
     },

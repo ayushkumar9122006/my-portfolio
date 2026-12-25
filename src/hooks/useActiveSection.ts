@@ -12,7 +12,8 @@ export function useActiveSection(ids: readonly string[]) {
         const el = document.getElementById(id);
         if (el && el.getBoundingClientRect().top <= line) current = id;
       }
-      const atEnd = window.innerHeight + window.scrollY >= document.documentElement.scrollHeight - 4;
+      // scrollY guard: before the lower sections mount, the short page would count as fully scrolled.
+      const atEnd = window.scrollY > 0 && window.innerHeight + window.scrollY >= document.documentElement.scrollHeight - 4;
       setActive(atEnd ? ids[ids.length - 1] : current);
     };
     const onScroll = () => {

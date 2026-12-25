@@ -1,5 +1,8 @@
 import { SectionHeading } from './SectionHeading';
 
+const INTRO =
+  'I’m Ayush Kumar, a B.Tech student at IIT Patna with a strong interest in artificial intelligence, software engineering, and building impactful digital products.';
+
 const facts = [
   { k: 'Education', v: 'IIT Patna, B.Tech 2024–2028' },
   { k: 'Discipline', v: 'Mechanical Engineering' },
@@ -15,9 +18,10 @@ export function About() {
         <SectionHeading index="01" label="About" id="about-title" title="Curiosity drives me. Engineering defines me." />
         <div className="grid gap-14 lg:grid-cols-[1.15fr_1fr] lg:gap-24">
           <div className="space-y-6 text-lg leading-relaxed text-muted">
-            <p data-reveal className="text-2xl leading-snug text-fg sm:text-3xl">
-              I’m Ayush Kumar, a B.Tech student at IIT Patna with a strong interest in artificial intelligence, software
-              engineering, and building impactful digital products.
+            <p data-read className="text-2xl leading-snug text-fg sm:text-3xl">
+              {INTRO.split(' ').map((word, i) => (
+                <span key={i}>{word} </span>
+              ))}
             </p>
             <p data-reveal>
               My journey combines engineering fundamentals with hands-on software development. I enjoy transforming complex

@@ -41,6 +41,7 @@ export function Navbar() {
 
   return (
     <LazyMotion features={domAnimation}>
+      <span className="scroll-progress" aria-hidden="true" />
       <header className="fixed inset-x-0 top-0 z-40 px-3 pt-3 sm:px-5">
         <nav
           aria-label="Primary"
