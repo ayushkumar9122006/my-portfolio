@@ -33,7 +33,7 @@ export const projects: Project[] = [
     },
     stack: ['React', 'Vite', 'FastAPI', 'PostgreSQL', 'SQLAlchemy', 'Neon', 'Tesseract.js', 'Docker'],
     repo: { url: gh('Quizee'), isPublic: false },
-    demo: 'https://crazyexam.netlify.app',
+    demo: 'https://quizee-family.vercel.app',
     notes: [
       'Lab load test: 250 students writing a test at once, p95 81 ms and no errors (API on one CPU core).',
       'Screenshots come from a local copy filled with demo data. No real students appear.',

@@ -26,7 +26,7 @@ p{margin:2px 0}ul{margin:2px 0 6px;padding-left:16px}.row{display:flex;justify-c
 <h2>Experience</h2><div class="row"><b>Shiksha Coaching Classes</b><span>May 2026 – July 2026</span></div><div class="row"><b>Inditronix AI Labs</b><span>August 2025 – October 2025</span></div>
 <h2>Leadership</h2><p><b>Head of Database Community, AIR Cell, IIT Patna</b></p><ul><li>Led approximately 50 student volunteers.</li></ul>
 <h2>Projects</h2>
-<p><b>QuiZee</b> — JEE exam and analytics platform (React, FastAPI, PostgreSQL) · <a href="https://crazyexam.netlify.app">crazyexam.netlify.app</a></p><ul><li>Server-scored CBT exam screen, rank and percentile analytics, PDF question import.</li><li>Cut progress-page load from about 18 s to 0.5 s by optimising database access (benchmark: 2,000 students × 10 tests).</li></ul>
+<p><b>QuiZee</b> — JEE exam and analytics platform (React, FastAPI, PostgreSQL) · <a href="https://quizee-family.vercel.app">quizee-family.vercel.app</a></p><ul><li>Server-scored CBT exam screen, rank and percentile analytics, PDF question import.</li><li>Cut progress-page load from about 18 s to 0.5 s by optimising database access (benchmark: 2,000 students × 10 tests).</li></ul>
 <p><b>Unsupervised Deepfake Video Detection</b> — PyTorch, scikit-learn</p><ul><li>KMeans/GMM pseudo-labels on about 126,000 face images; M2TR transformer with contrastive learning.</li></ul>
 <p><b>Context Compression for AI Agents</b> — Python</p><ul><li>Graph-based conversation memory that compiles only active facts into the prompt.</li></ul>
 <p><b>PDF-GPT</b> — Sentence Transformers, FAISS, Ollama</p><ul><li>Local question answering over PDF documents.</li></ul>

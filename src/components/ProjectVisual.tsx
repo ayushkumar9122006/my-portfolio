@@ -22,7 +22,7 @@ function QuizeeVisual() {
   return (
     <Figure label="Actual screenshots · local copy with demo data">
       <div className="browser" data-parallax="24">
-        <div className="browser-bar"><i /><i /><i /><span>crazyexam.netlify.app</span></div>
+        <div className="browser-bar"><i /><i /><i /><span>quizee-family.vercel.app</span></div>
         <img src="/images/quizee-exam.webp" alt="QuiZee exam screen with question palette and timers" width="1200" height="755" loading="lazy" decoding="async" />
       </div>
       <div className="phone" data-parallax="60">

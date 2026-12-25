@@ -57,6 +57,7 @@ All text lives in `src/data/`; components do not need to change.
 
 Claims were checked against the repositories (December 2026).
 
+- QuiZee's live link is `quizee-family.vercel.app` (the address in its README). The originally supplied `crazyexam.netlify.app` serves a different "CS1201 EXAM" login page.
 - QuiZee no longer uses WebSockets (removed according to its changelog), so they are not listed for it.
 - The 18 s → 0.5 s figure is QuiZee's *My Progress* page in a local benchmark of 2,000 students × 10 tests.
 - OmniMind AI is at the design stage and is presented as such.
