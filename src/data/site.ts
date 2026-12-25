@@ -8,7 +8,7 @@ export const site = {
   /** Replace public/resume.pdf with your own résumé (same file name). */
   resume: { href: '/resume.pdf', fileName: 'Ayush-Kumar-Resume.pdf' },
   github: { user: 'ayushkumar9122006', url: 'https://github.com/ayushkumar9122006' },
-  linkedin: 'https://www.linkedin.com/in/ayush-kumar-bb342327b',
+  linkedin: 'https://www.linkedin.com/in/ayushkumar-iitp',
 } as const;
 
 export const navItems = [

@@ -8,7 +8,11 @@ export const timeline: TimelineEntry[] = [
     role: 'Head, Database Committee',
     period: '2026 – 2027',
     kind: 'Leadership',
-    details: ['Alumni & International (AIR) Cell.', 'Led approximately 50 student volunteers.'],
+    details: [
+      'Lead 50 student volunteers at the Alumni & International (AIR) Cell, standardising data validation across 5,000+ alumni records.',
+      'Segmented alumni by category and domain to recommend invitees for each event.',
+      'Built a working website for the cell’s data management.',
+    ],
   },
   {
     id: 'air-associate',
